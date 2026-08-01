@@ -1,0 +1,13 @@
+{
+  "name": "SocietyManager",
+  "short_name": "Society",
+  "description": "Society & Apartment Management System",
+  "start_url": "/ems/dashboard",
+  "display": "standalone",
+  "background_color": "#0d6efd",
+  "theme_color": "#0d6efd",
+  "icons": [
+    { "src": "/ems/public/assets/img/icon.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/ems/public/assets/img/icon.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
